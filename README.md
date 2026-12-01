@@ -34,6 +34,11 @@ or `symbols.diode_xs_down`. Use `led_sm`, `avalanche_diode_sm`, or `zener_diode_
 use the `1`/`pos`/`anode` and
 `2`/`neg`/`cathode` pin aliases.
 
+Use `symbols.electret_microphone_right` (or `_left`, `_up`, `_down`) for a
+two-terminal microphone capsule. Pin 1 (`pos`, `out`) is the biased signal
+output and pin 2 (`neg`, `gnd`) is its return. This matches the
+[CMEJ-9745-37-P terminal connections](https://www.mouser.com/datasheet/2/670/cmej-9745-37-p-1605179.pdf#page=2).
+
 ## Adding New Symbols
 
 1. Add a new svg file to the `./assets/symbols` directory (copy volt_meter.svg to a new file named `<symbol_name>.svg`)
