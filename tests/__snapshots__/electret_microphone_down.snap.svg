@@ -1,0 +1,33 @@
+<svg width="150" height="150" viewBox="-1.68 -0.12 2.1599999999999997 1.4400000000000002" xmlns="http://www.w3.org/2000/svg"><path d="M-0.10000000000000009,1.2000000000000002 L-1.1,1.2000000000000002" fill="none" stroke="black" stroke-width="0.02" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-0.20000000000000023,0 L-0.20000000000000018,0.4" fill="none" stroke="black" stroke-width="0.02" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-1,0 L-1,0.4" fill="none" stroke="black" stroke-width="0.02" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0,0 L0,0.2" fill="none" stroke="black" stroke-width="0.02" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0.09999999999999998,0.10000000000000009 L-0.10000000000000014,0.10000000000000009" fill="none" stroke="black" stroke-width="0.02" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-0.4500000000000002,0.6000000000000001 L-0.75,0.6000000000000001" fill="none" stroke="black" stroke-width="0.02" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M-0.4500000000000002,0.8 L-0.75,0.8" fill="none" stroke="black" stroke-width="0.02" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="0.29999999999999993" y="0.6000000000000001" dx="0" dy="0.037500000000000006" text-anchor="start" style="font: 0.1px monospace; fill: black">{REF}</text><rect x="0.2874999999999999" y="0.5875000000000001" width="0.025" height="0.025" fill="blue" />
+    <text x="-1.5" y="0.6000000000000001" dx="0" dy="0.037500000000000006" text-anchor="end" style="font: 0.1px monospace; fill: black">{VAL}</text><rect x="-1.5125" y="0.5875000000000001" width="0.025" height="0.025" fill="blue" />
+    <circle cx="-0.6000000000000001" cy="0.7000000000000002" r="0.5" fill="none" stroke="black" stroke-width="0.02" />
+
+
+    <line x1="-1.025" y1="-0.025" x2="-0.975" y2="0.025" stroke="red" stroke-width="0.004" />
+    <line x1="-1.025" y1="0.025" x2="-0.975" y2="-0.025" stroke="red" stroke-width="0.004" />
+
+    <text x="-1.04" y="0.09"
+      text-anchor="middle" style="font: 0.08px monospace; fill: #833;">2</text>
+
+
+
+    <line x1="-0.22500000000000023" y1="-0.025" x2="-0.17500000000000024" y2="0.025" stroke="red" stroke-width="0.004" />
+    <line x1="-0.22500000000000023" y1="0.025" x2="-0.17500000000000024" y2="-0.025" stroke="red" stroke-width="0.004" />
+
+    <text x="-0.24000000000000024" y="0.09"
+      text-anchor="middle" style="font: 0.08px monospace; fill: #833;">1</text>
+
+<path d="M -0.6000000000000001 0.5750000000000001 L -0.5750000000000001 0.6000000000000001 L -0.6000000000000001 0.6250000000000001 L -0.6250000000000001 0.6000000000000001 Z" fill="green" />
+<text x="-1.5" y="-1.2000000000000002" style="font: 0.05px monospace; fill: #833;">1.80 x 1.20</text>
+<text x="-1.5" y="-1.2500000000000002" dy="-0.15" style="font: 0.05px monospace; fill: #833;">2 [neg, gnd]</text>
+<text x="-1.5" y="-1.3000000000000003" dy="-0.15" style="font: 0.05px monospace; fill: #833;">1 [pos, out]</text>
+<text x="-1.5" y="-1.2000000000000002" style="font: 0.05px monospace; fill: #833;">1.80 x 1.20</text>
+<text x="-1.5" y="-1.2500000000000002" dy="-0.15" style="font: 0.05px monospace; fill: #833;">2 [neg, gnd]</text>
+<text x="-1.5" y="-1.3000000000000003" dy="-0.15" style="font: 0.05px monospace; fill: #833;">1 [pos, out]</text></svg>

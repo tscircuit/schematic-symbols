@@ -146,6 +146,10 @@ import _dual_series_schottky_diode_down from "./../symbols/dual_series_schottky_
 import _dual_series_schottky_diode_left from "./../symbols/dual_series_schottky_diode_left"
 import _dual_series_schottky_diode_right from "./../symbols/dual_series_schottky_diode_right"
 import _dual_series_schottky_diode_up from "./../symbols/dual_series_schottky_diode_up"
+import _electret_microphone_down from "./../symbols/electret_microphone_down"
+import _electret_microphone_left from "./../symbols/electret_microphone_left"
+import _electret_microphone_right from "./../symbols/electret_microphone_right"
+import _electret_microphone_up from "./../symbols/electret_microphone_up"
 import _ferrite_bead_down from "./../symbols/ferrite_bead_down"
 import _ferrite_bead_left from "./../symbols/ferrite_bead_left"
 import _ferrite_bead_right from "./../symbols/ferrite_bead_right"
@@ -585,6 +589,10 @@ export default {
   "dual_series_schottky_diode_left": _dual_series_schottky_diode_left,
   "dual_series_schottky_diode_right": _dual_series_schottky_diode_right,
   "dual_series_schottky_diode_up": _dual_series_schottky_diode_up,
+  "electret_microphone_down": _electret_microphone_down,
+  "electret_microphone_left": _electret_microphone_left,
+  "electret_microphone_right": _electret_microphone_right,
+  "electret_microphone_up": _electret_microphone_up,
   "ferrite_bead_down": _ferrite_bead_down,
   "ferrite_bead_left": _ferrite_bead_left,
   "ferrite_bead_right": _ferrite_bead_right,
