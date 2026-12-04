@@ -34,6 +34,13 @@ or `symbols.diode_xs_down`. Use `led_sm`, `avalanche_diode_sm`, or `zener_diode_
 use the `1`/`pos`/`anode` and
 `2`/`neg`/`cathode` pin aliases.
 
+For a bipolar transistor without the enclosing circle, use
+`npn_bipolar_transistor_uncircled` or `pnp_bipolar_transistor_uncircled`
+with the same orientation suffix as the circled symbol (`_left`, `_right`,
+`_up`, `_down`, `_horz`, or `_vert`). For example,
+`symbols.npn_bipolar_transistor_uncircled_left` places the base at the top
+and the emitter on the left.
+
 ## Adding New Symbols
 
 1. Add a new svg file to the `./assets/symbols` directory (copy volt_meter.svg to a new file named `<symbol_name>.svg`)
