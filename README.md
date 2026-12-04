@@ -36,8 +36,7 @@ use the `1`/`pos`/`anode` and
 
 For a bipolar transistor without the enclosing circle, use
 `npn_bipolar_transistor_uncircled` or `pnp_bipolar_transistor_uncircled`
-with the same orientation suffix as the circled symbol (`_left`, `_right`,
-`_up`, `_down`, `_horz`, or `_vert`). For example,
+with the suffix `_left`, `_right`, `_up`, or `_down`. For example,
 `symbols.npn_bipolar_transistor_uncircled_left` places the base at the top
 and the emitter on the left.
 

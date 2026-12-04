@@ -233,11 +233,9 @@ import _npn_bipolar_transistor_horz from "./../symbols/npn_bipolar_transistor_ho
 import _npn_bipolar_transistor_left from "./../symbols/npn_bipolar_transistor_left"
 import _npn_bipolar_transistor_right from "./../symbols/npn_bipolar_transistor_right"
 import _npn_bipolar_transistor_uncircled_down from "./../symbols/npn_bipolar_transistor_uncircled_down"
-import _npn_bipolar_transistor_uncircled_horz from "./../symbols/npn_bipolar_transistor_uncircled_horz"
 import _npn_bipolar_transistor_uncircled_left from "./../symbols/npn_bipolar_transistor_uncircled_left"
 import _npn_bipolar_transistor_uncircled_right from "./../symbols/npn_bipolar_transistor_uncircled_right"
 import _npn_bipolar_transistor_uncircled_up from "./../symbols/npn_bipolar_transistor_uncircled_up"
-import _npn_bipolar_transistor_uncircled_vert from "./../symbols/npn_bipolar_transistor_uncircled_vert"
 import _npn_bipolar_transistor_up from "./../symbols/npn_bipolar_transistor_up"
 import _npn_bipolar_transistor_vert from "./../symbols/npn_bipolar_transistor_vert"
 import _opamp_no_power_down from "./../symbols/opamp_no_power_down"
@@ -281,11 +279,9 @@ import _pnp_bipolar_transistor_horz from "./../symbols/pnp_bipolar_transistor_ho
 import _pnp_bipolar_transistor_left from "./../symbols/pnp_bipolar_transistor_left"
 import _pnp_bipolar_transistor_right from "./../symbols/pnp_bipolar_transistor_right"
 import _pnp_bipolar_transistor_uncircled_down from "./../symbols/pnp_bipolar_transistor_uncircled_down"
-import _pnp_bipolar_transistor_uncircled_horz from "./../symbols/pnp_bipolar_transistor_uncircled_horz"
 import _pnp_bipolar_transistor_uncircled_left from "./../symbols/pnp_bipolar_transistor_uncircled_left"
 import _pnp_bipolar_transistor_uncircled_right from "./../symbols/pnp_bipolar_transistor_uncircled_right"
 import _pnp_bipolar_transistor_uncircled_up from "./../symbols/pnp_bipolar_transistor_uncircled_up"
-import _pnp_bipolar_transistor_uncircled_vert from "./../symbols/pnp_bipolar_transistor_uncircled_vert"
 import _pnp_bipolar_transistor_up from "./../symbols/pnp_bipolar_transistor_up"
 import _pnp_bipolar_transistor_vert from "./../symbols/pnp_bipolar_transistor_vert"
 import _potentiometer_horz from "./../symbols/potentiometer_horz"
@@ -684,11 +680,9 @@ export default {
   "npn_bipolar_transistor_left": _npn_bipolar_transistor_left,
   "npn_bipolar_transistor_right": _npn_bipolar_transistor_right,
   "npn_bipolar_transistor_uncircled_down": _npn_bipolar_transistor_uncircled_down,
-  "npn_bipolar_transistor_uncircled_horz": _npn_bipolar_transistor_uncircled_horz,
   "npn_bipolar_transistor_uncircled_left": _npn_bipolar_transistor_uncircled_left,
   "npn_bipolar_transistor_uncircled_right": _npn_bipolar_transistor_uncircled_right,
   "npn_bipolar_transistor_uncircled_up": _npn_bipolar_transistor_uncircled_up,
-  "npn_bipolar_transistor_uncircled_vert": _npn_bipolar_transistor_uncircled_vert,
   "npn_bipolar_transistor_up": _npn_bipolar_transistor_up,
   "npn_bipolar_transistor_vert": _npn_bipolar_transistor_vert,
   "opamp_no_power_down": _opamp_no_power_down,
@@ -732,11 +726,9 @@ export default {
   "pnp_bipolar_transistor_left": _pnp_bipolar_transistor_left,
   "pnp_bipolar_transistor_right": _pnp_bipolar_transistor_right,
   "pnp_bipolar_transistor_uncircled_down": _pnp_bipolar_transistor_uncircled_down,
-  "pnp_bipolar_transistor_uncircled_horz": _pnp_bipolar_transistor_uncircled_horz,
   "pnp_bipolar_transistor_uncircled_left": _pnp_bipolar_transistor_uncircled_left,
   "pnp_bipolar_transistor_uncircled_right": _pnp_bipolar_transistor_uncircled_right,
   "pnp_bipolar_transistor_uncircled_up": _pnp_bipolar_transistor_uncircled_up,
-  "pnp_bipolar_transistor_uncircled_vert": _pnp_bipolar_transistor_uncircled_vert,
   "pnp_bipolar_transistor_up": _pnp_bipolar_transistor_up,
   "pnp_bipolar_transistor_vert": _pnp_bipolar_transistor_vert,
   "potentiometer_horz": _potentiometer_horz,
