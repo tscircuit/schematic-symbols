@@ -1,3 +1,4 @@
+import legacySymbol from "../legacy-symbols/crystal_4pin_down"
 import svgJson from "assets/generated/crystal_4pin.json"
 import { modifySymbol } from "drawing/modify-symbol/modify-symbol"
 
@@ -23,6 +24,7 @@ const symbol = modifySymbol({
   .build()
 
 export default {
+  legacyVariants: [legacySymbol],
   ...symbol,
   size: { width: 1.4, height: 1.2 },
 }

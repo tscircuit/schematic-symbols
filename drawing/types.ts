@@ -52,6 +52,8 @@ export type Primitive =
   | BoxPrimitive
 
 export interface SchSymbol {
+  /** Older artwork retained for saved circuits with different terminal positions. */
+  legacyVariants?: SchSymbol[]
   primitives: Primitive[]
   center: Point
   ports: Port[]
