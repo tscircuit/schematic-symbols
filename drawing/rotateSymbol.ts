@@ -230,8 +230,12 @@ export const rotateRightFacingSymbol = (
     left: -Math.PI,
   }
 
+  const effectiveOrientation = newOrientation ?? "up"
+  const isQuarterTurn =
+    effectiveOrientation === "up" || effectiveOrientation === "down"
+
   const transform = rotate(
-    newOrientation ? angleMap[newOrientation] : Math.PI / 2,
+    angleMap[effectiveOrientation],
     symbol.center.x,
     symbol.center.y,
   )
@@ -256,7 +260,7 @@ export const rotateRightFacingSymbol = (
 
         primitive.anchor = rotateRightFacingAnchor(
           primitive.anchor,
-          newOrientation ?? "right",
+          effectiveOrientation,
         )
 
         return {
@@ -283,8 +287,8 @@ export const rotateRightFacingSymbol = (
           ...primitive,
           x: rotatedCorner.x,
           y: rotatedCorner.y,
-          width: primitive.height,
-          height: primitive.width,
+          width: isQuarterTurn ? primitive.height : primitive.width,
+          height: isQuarterTurn ? primitive.width : primitive.height,
         }
     }
   })
