@@ -16,15 +16,20 @@ export function getBoundsOfSvgJson(svgJson: INode): {
   let minY = Number.POSITIVE_INFINITY
   let maxY = Number.NEGATIVE_INFINITY
 
+  function includePoint(x: number, y: number) {
+    if (!Number.isFinite(x) || !Number.isFinite(y)) return
+    minX = Math.min(minX, x)
+    maxX = Math.max(maxX, x)
+    minY = Math.min(minY, y)
+    maxY = Math.max(maxY, y)
+  }
+
   function processNode(node: INode) {
     if (node.name === "path" && node.attributes.d) {
       const points = svgPathToPoints(node.attributes.d)
 
       for (const point of points) {
-        minX = Math.min(minX, point.x)
-        maxX = Math.max(maxX, point.x)
-        minY = Math.min(minY, point.y)
-        maxY = Math.max(maxY, point.y)
+        includePoint(point.x, point.y)
       }
     }
 
@@ -37,11 +42,11 @@ export function getBoundsOfSvgJson(svgJson: INode): {
       const cx = Number.parseFloat(node.attributes.cx)
       const cy = Number.parseFloat(node.attributes.cy)
       const r = Number.parseFloat(node.attributes.r)
-
-      minX = Math.min(minX, cx - r)
-      maxX = Math.max(maxX, cx + r)
-      minY = Math.min(minY, cy - r)
-      maxY = Math.max(maxY, cy + r)
+      if (Number.isFinite(cx) && Number.isFinite(cy) && Number.isFinite(r)) {
+        const radius = Math.abs(r)
+        includePoint(cx - radius, cy - radius)
+        includePoint(cx + radius, cy + radius)
+      }
     }
 
     if (
@@ -55,21 +60,22 @@ export function getBoundsOfSvgJson(svgJson: INode): {
       const y = Number.parseFloat(node.attributes.y)
       const width = Number.parseFloat(node.attributes.width)
       const height = Number.parseFloat(node.attributes.height)
-
-      minX = Math.min(minX, x)
-      maxX = Math.max(maxX, x + width)
-      minY = Math.min(minY, y)
-      maxY = Math.max(maxY, y + height)
+      if (
+        Number.isFinite(x) &&
+        Number.isFinite(y) &&
+        Number.isFinite(width) &&
+        Number.isFinite(height)
+      ) {
+        includePoint(x, y)
+        includePoint(x + width, y + height)
+      }
     }
 
     if (node.name === "text" && node.attributes.x && node.attributes.y) {
       const x = Number.parseFloat(node.attributes.x)
       const y = Number.parseFloat(node.attributes.y)
 
-      minX = Math.min(minX, x)
-      maxX = Math.max(maxX, x)
-      minY = Math.min(minY, y)
-      maxY = Math.max(maxY, y)
+      includePoint(x, y)
     }
 
     if (node.children) {
@@ -78,6 +84,19 @@ export function getBoundsOfSvgJson(svgJson: INode): {
   }
 
   processNode(svgJson)
+
+  if (!Number.isFinite(minX)) {
+    return {
+      minX: 0,
+      maxX: 0,
+      minY: 0,
+      maxY: 0,
+      width: 0,
+      height: 0,
+      centerX: 0,
+      centerY: 0,
+    }
+  }
 
   const width = Math.abs(maxX - minX)
   const height = Math.abs(maxY - minY)

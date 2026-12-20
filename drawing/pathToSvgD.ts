@@ -11,6 +11,7 @@ export function pathToSvgD(
     yUpPositive?: boolean
   },
 ): string {
+  if (points.length === 0) return ""
   const pathCommands = points
     .map(
       (point, index) =>

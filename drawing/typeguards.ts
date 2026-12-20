@@ -144,13 +144,17 @@ export function isSvgData(value: any): value is SvgData {
     typeof value === "object" &&
     value !== null &&
     typeof value.paths === "object" &&
+    value.paths !== null &&
     Object.values(value.paths).every(isPathPrimitive) &&
     typeof value.texts === "object" &&
+    value.texts !== null &&
     Object.values(value.texts).every(isTextPrimitive) &&
     typeof value.refblocks === "object" &&
+    value.refblocks !== null &&
     Object.values(value.refblocks).every(isPoint) &&
     isBounds(value.bounds) &&
     typeof value.circles === "object" &&
+    value.circles !== null &&
     Object.values(value.circles).every(isCirclePrimitive)
   )
 }

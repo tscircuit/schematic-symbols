@@ -28,9 +28,14 @@ export function svgPathToPoints(d: string): Array<{ x: number; y: number }> {
         )
         break
       case "S":
+        points.push(
+          { x: command.x2, y: command.y2 },
+          { x: command.x, y: command.y },
+        )
+        break
       case "Q":
         points.push(
-          { x: command.x0, y: command.y0 },
+          { x: command.x1, y: command.y1 },
           { x: command.x, y: command.y },
         )
         break

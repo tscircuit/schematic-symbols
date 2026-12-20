@@ -28,9 +28,10 @@ export function serializeSvgPathCommands(pathData: Command[]): string {
           break
         case "S":
         case "s":
+          result += `${command.x2},${command.y2} ${command.x},${command.y}`
+          break
         case "Q":
         case "q":
-          // @ts-ignore
           result += `${command.x1},${command.y1} ${command.x},${command.y}`
           break
         case "A":
